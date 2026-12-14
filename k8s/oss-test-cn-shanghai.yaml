@@ -58,7 +58,8 @@ spec:
       restartPolicy: Never
       containers:
         - name: oss-test
-          image: test-acr-business-registry-vpc.cn-shanghai.cr.aliyuncs.com/test-llm-compressor/repo-test-proj:v1
+          image: test-acr-business-registry.cn-shanghai.cr.aliyuncs.com/test-llm-compressor/repo-test-proj:v1
+          imagePullPolicy: IfNotPresent
           env:
             - name: CLUSTER_REGION
               value: cn-shanghai
